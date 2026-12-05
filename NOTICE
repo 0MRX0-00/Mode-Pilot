@@ -1,0 +1,14 @@
+ModePilot
+Copyright 2026 [COPYRIGHT HOLDER NAME]
+
+This product includes software developed by third-party open-source projects,
+which remain subject to their respective licenses:
+
+- AndroidX / Jetpack Compose (The Android Open Source Project)
+  Licensed under the Apache License, Version 2.0
+
+- Kotlin Standard Library & Kotlinx Coroutines (JetBrains)
+  Licensed under the Apache License, Version 2.0
+
+- Shizuku API & Provider (`dev.rikka.shizuku:api`, `dev.rikka.shizuku:provider`)
+  Licensed under the Apache License, Version 2.0
